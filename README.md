@@ -14,7 +14,7 @@ Three pipelines that turn scanned Ecuadorian public records into structured, sea
 
 ### Other selected work
 
-- **[autoencoders---telecommunications](https://github.com/AgesFranciscoTeran/autoencoders---telecommunications)**: When can an autoencoder compress binary signals better than classical methods? Benchmarked against Shannon bounds and optimal baselines.
+- **[bpsk-autoencoder-compression](https://github.com/AgesFranciscoTeran/bpsk-autoencoder-compression)**: When can an autoencoder compress a bit stream better than classical methods? Binary-latent autoencoders on five sources with exact entropy, measured against Shannon bounds and Lloyd-Max baselines over 4 seeds: they win narrowly on correlational and geometric structure (best point BER 0.0107, 0.0011 on the 90 % most confident bits) and fail on algebraic redundancy because of the training objective, not learnability. Fully reproduced from the published code.
 - **[delphi-pipeline](https://github.com/AgesFranciscoTeran/delphi-pipeline)**: LLM-based method to analyze free-text Delphi consensus studies round by round, validated against human coding. Paper in preparation.
 - **[kairos-tech](https://github.com/AgesFranciscoTeran/kairos-tech)**: Wearable that estimates physiological arousal from wrist signals and triggers local interventions.
 
