@@ -4,9 +4,16 @@ Applied Mathematics and Computing student at Universidad San Francisco de Quito 
 
 Research assistant at the DataHub lab · Founder and chair of the IEEE Computational Intelligence Society student chapter at USFQ
 
-### Selected work
+### Research at the DataHub lab, USFQ
+
+Three pipelines that turn scanned Ecuadorian public records into structured, searchable data: measured OCR, rules first and language models only where reading is needed, quotes verified against the source, and results delivered as SQLite databases and offline explorers.
 
 - **[ecuador-news-nlp-pipeline](https://github.com/AgesFranciscoTeran/ecuador-news-nlp-pipeline)**: OCR and NLP pipeline that turns ~800k scanned newspaper pages (2001–2026) into a dated corpus and a vector database of 9.5M passages.
+- **Comptroller audit reports** (`cge-audit-reports-pipeline`, private repository): finding-level data from 489 scanned audit reports on public health institutions (23k pages). Hybrid OCR chosen by benchmarking 35 configurations, LLM extraction of condition, cause and effect, and a temporal model of audit campaigns and re-audits.
+- **National Assembly minutes** (`anac-assembly-minutes-pipeline`, private repository): 12.8k session minutes of Ecuador's Congress and National Assembly (1831–2026, 605k pages) turned into agenda items, 564k interventions, votes and bill trajectories. A study version follows how the COVID-19 pandemic and the 2023 "muerte cruzada" crisis reached the Plenary, with a temporal regime model and blind validation by three domain experts.
+
+### Other selected work
+
 - **[autoencoders---telecommunications](https://github.com/AgesFranciscoTeran/autoencoders---telecommunications)**: When can an autoencoder compress binary signals better than classical methods? Benchmarked against Shannon bounds and optimal baselines.
 - **[delphi-pipeline](https://github.com/AgesFranciscoTeran/delphi-pipeline)**: LLM-based method to analyze free-text Delphi consensus studies round by round, validated against human coding. Paper in preparation.
 - **[kairos-tech](https://github.com/AgesFranciscoTeran/kairos-tech)**: Wearable that estimates physiological arousal from wrist signals and triggers local interventions.
